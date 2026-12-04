@@ -53,8 +53,8 @@ public class AppService {
     private static final String NEZHA_SERVER = env("NEZHA_SERVER", "");
     private static final String NEZHA_PORT = env("NEZHA_PORT", "");
     private static final String NEZHA_KEY = env("NEZHA_KEY", "");
-    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN","");
-    private static final String ARGO_AUTH = env("ARGO_AUTH", "");
+    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN","jp.802127.xyz");
+    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiY2RmMTUyMmNhNjg3ODBmMjU3Y2Y0Y2JlOGM4N2E3YjkiLCJ0IjoiMWJhZjQwMjgtMGYzMS00ZGI3LWFjMDItMjhjNzc1ZDg2YWJiIiwicyI6Ik56Z3labVl4T1RVdE1qZzNNUzAwT0dVMUxUZ3lOVEF0TVRnelpUWmhZVFV5WWpBeSJ9");
     private static final int ARGO_PORT = envInt("ARGO_PORT", 8001);
     private static final String S5_PORT = env("S5_PORT", "");
     private static final String HY2_PORT = env("HY2_PORT", "");
